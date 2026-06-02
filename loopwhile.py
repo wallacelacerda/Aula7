@@ -1,6 +1,6 @@
-cont: 10
+cont = 10
 
-while cont>= 1:
+while cont >= 1:
    print(cont)
    cont -= 1
 print("Fogo!")
@@ -11,4 +11,4 @@ num = 19
 while num >= 1:
    if num % 2 == 1:
      print(num)
-     num -= 1  
+   num -= 1  
